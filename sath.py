@@ -65,7 +65,7 @@ with st.sidebar:
         if st.session_state.page == page:
             st.markdown('</div>', unsafe_allow_html=True)
     st.markdown("---")
-
+    st.caption("Made by Sathvik Bobby")
 # ----------------------------------
 # ---------- HOME PAGE ------------
 # ----------------------------------

@@ -1,0 +1,85 @@
+# SIMPLE_DATASCIENCE_DASHBOARD  
+A lightweight, interactive Streamlit dashboard for performing basic data science tasks with intuitive workflow and real-time feedback.
+
+---------------------------------------
+## [1.2.0] - 13-07-2025
+
+### Added
+- **Advanced Timer Module** with:
+  - Manual time entry and preset durations (Pomodoro, etc.)
+  - Visual progress indicator and completion alerts
+  - Pause/resume functionality for workflow management
+- **Enhanced Chat Integration**:
+  - Embedded AI assistant for data science queries
+  - Context-aware help for dashboard features
+- **Multi-Column Visualization**:
+  - 3D scatter plots for trivariate analysis
+  - Polar and area charts for alternative representations
+  - Dynamic color coding by categorical variables
+
+### Changed
+- **Revamped Data Cleaning**:
+  - Context-aware imputation using adjacent values
+  - Type conversion support for datetime and categorical data
+  - Batch processing for multiple columns
+- **Dashboard Performance**:
+  - Optimized dataframe operations
+  - Cached expensive computations
+- **UI/UX Improvements**:
+  - Tab-based navigation for cleaning tools
+  - Consistent styling across all modules
+  - Better error handling and user feedback
+
+---------------------------------------
+## [1.1.1] - 28-06-2025
+
+### Added
+- **Data Cleaner module** with options to:
+  - Remove rows or columns containing missing values  
+  - Replace missing data with mean, median, or custom values  
+  - Preview changes before applying them to the dataset  
+- **Download cleaned dataset** feature as a CSV file after transformations  
+- Real-time **missing value summary** with count and percentage per column
+
+### Changed 
+- **Streamlined user workflow** so file upload → data cleaning → profiling → visualization feels intuitive and linear  
+- **Reorganized layout** to better separate raw data, cleaned data, and charts  
+- **Improved UI feedback** for cleaning actions, with confirmation alerts and undo options for safer data manipulation
+
+---------------------------------------
+## [1.1.0] - 22-06-2025
+### Added
+- Support for **CSV file uploads**, enabling dynamic dataset analysis without code
+- Integration of **data profiling tools** using `pandas-profiling`/`ydata-profiling` for auto-generated summaries
+- **Statistics panel** showing core metrics (mean, median, mode, standard deviation)
+- **Visualization tab** with:
+  - Histogram plotting
+  - Scatter plots
+  - Correlation heatmaps
+
+### Changed
+- **Upgraded Streamlit** to latest stable version
+- **Improved responsive layout** for mobile/tablet screens
+- Polished chart and table styling
+
+---------------------------------------
+## [1.0.1] - 18-06-2025
+### Fixed
+- Resolved **dashboard crash** on malformed CSV uploads
+- Corrected **number formatting inconsistencies**
+- Better empty dataset handling
+
+---------------------------------------
+## [1.0.0] - 10-06-2025
+### Added
+- Initial release with:
+  - Streamlit sidebar navigation
+  - Basic data preview functionality
+  - File upload handling
+
+---------------------------------------
+## [Upcoming Features]
+- **Automated report generation** (PDF/HTML)
+- **Machine learning quick-tools** (basic regression/classification)
+- **Team collaboration features** (shared session states)
+- **Database connectivity** (SQL, MongoDB support)
